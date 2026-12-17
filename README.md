@@ -1,6 +1,4 @@
-# JSPproject
-
-README에 노출되어 있던 API 키는 AI 에이전트를 이용해 플레이스홀더로 리팩토링하였고, 문서는 Codex가 작성하였습니다.
+# Trandirrupt
 
 공공데이터포털의 문화정보예술 API를 기반으로 전시회, 연극, 뮤지컬 정보를 조회하고 예매 기능을 제공하는 JSP 웹 프로젝트입니다.
 
@@ -18,17 +16,19 @@ README에 노출되어 있던 API 키는 AI 에이전트를 이용해 플레이�
 - 예매 및 결제 정보 저장
 - 리뷰 작성, 수정, 삭제, 좋아요
 - 관리자 회원/게시글 관리
+- 카카오결제 API 연동
+- 공공데이터 사용
 
 ## 사용 기술
 
-- Java
+- Java 1.8
 - JSP
 - HTML
 - CSS
 - JavaScript
 - jQuery
-- Oracle Database
-- Apache Tomcat
+- Oracle 11g
+- Apache Tomcat 9
 
 ## 프로젝트 구조
 
